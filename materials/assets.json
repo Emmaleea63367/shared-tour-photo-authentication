@@ -1,0 +1,35 @@
+[
+  {
+    "id": "IMG-A",
+    "group": "family-frame",
+    "revision": 1,
+    "quality": "full",
+    "visible": [
+      "pupil-1",
+      "pupil-2",
+      "other-guest"
+    ],
+    "file_digest": "bfa0dcf82b1e9da62271cc53e723441089d8081bb236f40e2afefacaceef2205"
+  },
+  {
+    "id": "IMG-B",
+    "group": "family-frame",
+    "revision": 1,
+    "quality": "masked",
+    "visible": [
+      "pupil-1",
+      "pupil-2"
+    ],
+    "file_digest": "5abd7505f2aa6013358f23db9865dbe8ab33978199c86c3087f24781fa8cdc46"
+  },
+  {
+    "id": "IMG-C",
+    "group": "single-frame",
+    "revision": 1,
+    "quality": "full",
+    "visible": [
+      "pupil-1"
+    ],
+    "file_digest": "92d798066a758d2259b09c8cc8094033f38156487259da8b0e67152ed078529b"
+  }
+]

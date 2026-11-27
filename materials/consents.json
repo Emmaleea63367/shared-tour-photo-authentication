@@ -1,0 +1,26 @@
+[
+  {
+    "id": "OK-1",
+    "depicted": "pupil-2",
+    "viewer": "A-1",
+    "group": "family-frame",
+    "maximum_quality": "full",
+    "status": "active"
+  },
+  {
+    "id": "OK-2",
+    "depicted": "other-guest",
+    "viewer": "A-1",
+    "group": "family-frame",
+    "maximum_quality": "full",
+    "status": "active"
+  },
+  {
+    "id": "OK-3",
+    "depicted": "pupil-1",
+    "viewer": "A-2",
+    "group": "family-frame",
+    "maximum_quality": "masked",
+    "status": "active"
+  }
+]

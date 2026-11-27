@@ -1,0 +1,16 @@
+[
+  {
+    "id": "C-1",
+    "account": "A-1",
+    "depicted": "pupil-1",
+    "trip": "trip-3",
+    "status": "active"
+  },
+  {
+    "id": "C-2",
+    "account": "A-2",
+    "depicted": "pupil-2",
+    "trip": "trip-3",
+    "status": "active"
+  }
+]

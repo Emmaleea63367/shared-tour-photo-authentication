@@ -1,0 +1,72 @@
+{
+  "accounts": {
+    "fields": [
+      "id",
+      "kind",
+      "subject",
+      "source"
+    ],
+    "references": {}
+  },
+  "claims": {
+    "fields": [
+      "id",
+      "account",
+      "depicted",
+      "trip",
+      "status"
+    ],
+    "references": {
+      "account": "accounts"
+    }
+  },
+  "assets": {
+    "fields": [
+      "id",
+      "group",
+      "revision",
+      "quality",
+      "visible",
+      "file_digest"
+    ],
+    "references": {}
+  },
+  "consents": {
+    "fields": [
+      "id",
+      "depicted",
+      "viewer",
+      "group",
+      "maximum_quality",
+      "status"
+    ],
+    "references": {
+      "viewer": "accounts"
+    }
+  },
+  "changes": {
+    "fields": [
+      "id",
+      "authority",
+      "target",
+      "action",
+      "at",
+      "detail"
+    ],
+    "references": {}
+  },
+  "cache_events": {
+    "fields": [
+      "id",
+      "asset",
+      "viewer",
+      "at",
+      "event",
+      "endpoint"
+    ],
+    "references": {
+      "asset": "assets",
+      "viewer": "accounts"
+    }
+  }
+}

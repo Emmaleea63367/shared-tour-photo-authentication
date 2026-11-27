@@ -1,0 +1,26 @@
+[
+  {
+    "id": "A-1",
+    "kind": "guardian",
+    "subject": "g11",
+    "source": "school"
+  },
+  {
+    "id": "A-2",
+    "kind": "guardian",
+    "subject": "g18",
+    "source": "school"
+  },
+  {
+    "id": "A-3",
+    "kind": "payer",
+    "subject": "p21",
+    "source": "sales"
+  },
+  {
+    "id": "A-4",
+    "kind": "staff",
+    "subject": "f8",
+    "source": "studio"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "L-1",
+    "asset": "IMG-A",
+    "viewer": "A-1",
+    "at": 550,
+    "event": "published",
+    "endpoint": "cache-north"
+  },
+  {
+    "id": "L-2",
+    "asset": "IMG-A",
+    "viewer": "A-1",
+    "at": 551,
+    "event": "fetched",
+    "endpoint": "cache-north"
+  },
+  {
+    "id": "L-3",
+    "asset": "IMG-B",
+    "viewer": "A-2",
+    "at": 553,
+    "event": "published",
+    "endpoint": "cache-south"
+  }
+]

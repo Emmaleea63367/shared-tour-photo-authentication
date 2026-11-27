@@ -1,0 +1,22 @@
+[
+  {
+    "id": "H-1",
+    "authority": "studio",
+    "target": "IMG-A",
+    "action": "correct_roster",
+    "at": 560,
+    "detail": [
+      "pupil-1",
+      "pupil-2",
+      "visitor-unresolved"
+    ]
+  },
+  {
+    "id": "H-2",
+    "authority": "school",
+    "target": "C-2",
+    "action": "stop",
+    "at": 561,
+    "detail": null
+  }
+]
