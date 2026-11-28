@@ -1,0 +1,12 @@
+{
+  "asset": "IMG-E",
+  "group": "single-frame",
+  "quality": "full",
+  "revision": 1,
+  "roster_version": 1,
+  "file_digest": "adc081046e3256c6edc844fe1c1d2dbc0b32f4d889b22ecf98ae47fa9c3b2dc9",
+  "viewer": "A-6",
+  "allowed_subjects": [
+    "pupil-3"
+  ]
+}

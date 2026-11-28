@@ -1,0 +1,13 @@
+{
+  "asset": "IMG-B",
+  "group": "family-frame",
+  "quality": "masked",
+  "revision": 1,
+  "roster_version": 1,
+  "file_digest": "99148a97a928635cd33dfd6b171f920bfd80097d82b68c0ab16c94d6ffb50b96",
+  "viewer": "A-2",
+  "allowed_subjects": [
+    "pupil-1",
+    "pupil-2"
+  ]
+}
